@@ -591,7 +591,7 @@ export default function Portfolio() {
                     style={{ transformOrigin: "center" }}
                   />
                   <Image
-                    src="/Bakary_Costume.png"
+                    src="/BakaryDiassy.jpg"
                     alt="Bakary"
                     width={320}
                     height={320}
